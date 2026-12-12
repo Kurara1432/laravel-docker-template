@@ -3,11 +3,13 @@ services:
     build: ./php
     volumes:
       - ./src:/var/www/src
+      - vendor:/var/www/src/vendor
       - ./php/000-default.conf:/etc/apache2/sites-enabled/000-default.conf
     ports:
       - 8080:80
     depends_on:
       - db
+
   db:
     image: mysql:8.0
     volumes:
@@ -18,5 +20,7 @@ services:
       - MYSQL_ROOT_PASSWORD=secret
       - MYSQL_DATABASE=laravel_app
       - LANG=C.UTF-8
+
 volumes:
   db:
+  vendor:
