@@ -16,9 +16,8 @@ class TodoController extends Controller
         // 追加
         $todo = new Todo();
         $todos = $todo->all();
-        dd($todos);
 
-        return view('todo.index'); // 修正
+        return view('todo.index', ['todos' => $todos]); // 修正
     }
     // <ここまで>
 }
