@@ -7,7 +7,7 @@
         <div class="card-header">ToDo作成</div>
         <div class="card-body">
           <!-- TODO: method・action属性を記述 -->
-          <form method="" action="">
+          <form method="post" action="{{ route('todo.store') }}">
               @csrf <!-- 追記 -->
             <div class="form-group row">
               <label for="name" class="col-md-4 col-form-label text-md-right">ToDo入力</label>

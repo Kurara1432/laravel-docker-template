@@ -9,10 +9,10 @@ class TodoSeeder extends Seeder
      *
      * @return void
      */
-    public function run()
+    public function run()//todosテーブルに2件のテストコードを投入することができます
     {
 
-        DB::table('todos')->truncate(); // 追記
+        DB::table('todos')->truncate(); //追記
 
         $testData = [
             [
@@ -26,7 +26,9 @@ class TodoSeeder extends Seeder
                 'updated_at' => now(),
             ],
         ];
-        
-        DB::table('todos')->insert($testData); // 追記
+    
+        DB::table('todos')->insert($testData); //追記
+
     }
+
 }
